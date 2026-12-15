@@ -62,6 +62,8 @@ Open the workbook in Excel. Blue cells are inputs. Change a value and every shee
 | Directive 2003/87/EC, Art. 10a(1a), and Implementing Decision (EU) 2026/1862 | CBAM factor 2026 to 2034 and cross-sectoral correction factor |
 | Commission proposal COM(2026) 616 (17 Jul 2026) | Slower phase-out, as a scenario only (not law) |
 | IAI Aluminium Sector GHG Protocol (Oct 2006) | Tier 1 prebake anode factor and Tier 2 cross-check |
+| SMM analysis of 2026 CBAM exposure for HS 7601 by country; Argus on the final aluminium benchmarks (Dec 2025) | Independent cross-check of default values and benchmarks |
+| GTRI estimate reported by Business Standard (31 Dec 2025) | Comparison with the published headline for Indian exporters |
 
 ## Note
 

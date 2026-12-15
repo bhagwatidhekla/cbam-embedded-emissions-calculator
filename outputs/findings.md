@@ -22,12 +22,13 @@ Independent learning project on public data. Definitive-period CBAM rules as at 
 5. The cost grows each year as free allocation phases out. With actual data, ingot moves from EUR 37 a tonne in 2026 to EUR 158 in 2034, about 11% of Hindalco's FY26 upstream EBITDA per tonne.
 6. CBAM sees only 10% of Hindalco's reported 19.2 t per tonne. The rest is mostly captive coal power (14.1 t per t), which counts as indirect and is outside CBAM for aluminium today.
 7. If indirect emissions were added from 2030 (hypothetical, not law), ingot would cost about EUR 1,291 per tonne in 2030. That is close to Hindalco's whole upstream EBITDA of about EUR 1,410 per tonne. Renewable power is the real long-term hedge.
-8. After the choice of data, the carbon price is the biggest driver. Between EUR 65 and EUR 130 a tonne, the importer's 2030 bill moves by EUR 2.1 m. The proposed slower phase-out would cut it by EUR 0.2 m.
+8. Against other origins, Hindalco looks strong on direct emissions. With actual data its ingot needs 0.469 certificates a tonne in 2026, just under the lowest default group (Australia, the US and others at 0.483) and far below China (1.913). Producers there can use actual data too, so this is an edge on defaults only.
+9. After the choice of data, the carbon price is the biggest driver. Between EUR 65 and EUR 130 a tonne, the importer's 2030 bill moves by EUR 2.1 m. The proposed slower phase-out would cut it by EUR 0.2 m.
 
 ## What would change the answer
 
 - Verified installation data: anode consumption, anode effect minutes and fuel use per smelter would replace the Tier 1 factor.
-- The official default values and benchmarks, read from the Official Journal annexes (DI1, DI2).
+- The official default values and benchmarks, read from the Official Journal annexes (DI1, DI2). Two independent sources already match the model: SMM's 2026 India exposure of 0.670 t per t equals my 0.670, and Argus's December 2025 report on the approved benchmarks gives the same values (1.423, plus 0.056 for sheet and 0.166 for foil).
 - The real EU volumes and product mix bought from Hindalco.
 - A recognised carbon price in India. The CCTS does not count today.
 - Any decision to bring indirect emissions into scope for aluminium.

@@ -14,6 +14,8 @@ An EU importer buys primary ingot (CN 7601 10), rolled sheet (7606) and foil (76
 - **Directive 2003/87/EC, Art. 10a(1a), and Implementing Decision (EU) 2026/1862**: CBAM factor 2026 to 2034 and cross-sectoral correction factor.
 - **Commission proposal COM(2026) 616 (17 Jul 2026)**: Slower phase-out, as a scenario only (not law).
 - **IAI Aluminium Sector GHG Protocol (Oct 2006)**: Tier 1 prebake anode factor and Tier 2 cross-check.
+- **SMM analysis of 2026 CBAM exposure for HS 7601 by country; Argus on the final aluminium benchmarks (Dec 2025)**: Independent cross-check of default values and benchmarks.
+- **GTRI estimate reported by Business Standard (31 Dec 2025)**: Comparison with the published headline for Indian exporters.
 
 ## 3. Formula
 
@@ -91,6 +93,25 @@ The indirect case adds 14.06 t per t from 2030: 14.0 MWh per t x 1.004 tCO2 per 
 | A17 | indirect_from_year | 2030 year | Hypothetical: indirect emissions added to aluminium from 2030. Not law; the Commission review COM(2025)783 asked whether to extend scope. |
 | A18 | coal_type | sub-bituminous label | Indian thermal coal treated as sub-bituminous for the IPCC default factor. |
 
-## 9. Checks
+## 9. How it compares with real CBAM analysis
+
+| Origin (2026, default values) | Net certificates per tonne of ingot |
+|---|---:|
+| India | 0.670 |
+| UAE, Bahrain, Egypt, Kazakhstan, UK | 0.670 |
+| Australia, Brazil, Saudi Arabia, US and others | 0.483 |
+| Canada | 0.769 |
+| Russia | 0.989 |
+| South Africa | 1.207 |
+| China | 1.913 |
+| Mozambique | 2.130 |
+| Hindalco ingot, actual data (this model) | 0.469 |
+
+- **Default values and benchmarks cross-checked.** SMM's country table gives India 0.670 certificates per tonne in 2026. My default case gives 0.670 (1.870 x 1.10 minus 0.975 x 1.423). Argus's December 2025 report on the approved benchmarks gives 1.423 for primary aluminium, plus 0.056 for sheet and 0.166 for foil, the values in goods.csv. The EUR-Lex text confirms point 5.2.4 sets no specific rules for aluminium, which supports A16.
+- **Where Hindalco stands.** With actual data, Hindalco's ingot needs 0.469 certificates a tonne in 2026, just under the lowest default group and a quarter of China's. Other producers can use actual data too.
+- **Against the headline estimates.** GTRI's widely reported estimate is that Indian steel and aluminium exporters may need to cut prices by 15% to 22%. It does not give an aluminium-only figure or its assumptions. For primary ingot, the direct-only rule keeps the 2026 cost near EUR 37 a tonne, about 3% of Hindalco's upstream EBITDA per tonne. The real risk is indirect emissions entering scope, shown in the hypothetical case.
+- **Phase-out proposal cross-checked.** COM(2026) 616 keeps 91.5% in 2028 and 15% from 2034 to 2037, ending in 2038. The model's proposed schedule matches for 2028 and 2034. It stops at 2034, so the extra years to 2037 are outside its range.
+
+## 10. Checks
 
 The workbook calculates every scenario, good and year with live formulas. The Checks sheet compares 80 values with `cbam.py`, including the published default values with mark-up (2.057, 2.244, 2.431). All pass. `cbam.checks()` runs 11 more tests in Python.
