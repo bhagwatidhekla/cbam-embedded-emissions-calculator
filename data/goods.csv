@@ -1,0 +1,4 @@
+cn,good,india_default,benchmark,volume_t,precursor,precursor_t_per_t,process_direct
+7601 10,Unwrought aluminium (primary ingot),1.870,1.423,20000,,0,
+7606,Plates sheets and strip over 0.2 mm,4.126,1.479,5000,7601 10,1.05,A9
+7607,Aluminium foil up to 0.2 mm,4.126,1.589,2000,7606,1.05,A10
